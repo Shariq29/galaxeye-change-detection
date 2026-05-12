@@ -1,0 +1,60 @@
+Project Time and Resource Log
+
+Candidate: Shariq Ahmad
+
+--------------------------------------------------
+
+Day 1
+- Dataset upload to Kaggle
+- Dataset structure exploration
+- TIFF image visualization
+- Initial preprocessing experiments
+
+Day 2
+- PyTorch dataset implementation
+- Stable TIFF loading using rasterio
+- DataLoader creation
+- Initial U-Net setup
+
+Day 3
+- Baseline MobileNetV2 U-Net training
+- Loss function experimentation
+- Validation pipeline setup
+- Metric computation
+
+Day 4
+- Data augmentation implementation
+- ResNet18 experimentation
+- Comparative training analysis
+- Confusion matrix generation
+
+Day 5
+- Final model training
+- Prediction visualization generation
+- Experimental analysis
+- Technical report preparation
+
+--------------------------------------------------
+
+Resources Used
+
+Hardware:
+- Kaggle GPU Environment
+
+Libraries:
+- PyTorch
+- segmentation_models_pytorch
+- rasterio
+- OpenCV
+- NumPy
+- scikit-learn
+- matplotlib
+
+--------------------------------------------------
+
+Final Best Metrics
+
+Precision : 0.7519
+Recall    : 0.5730
+F1 Score  : 0.6503
+IoU Score : 0.4818
